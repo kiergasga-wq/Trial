@@ -1,0 +1,5 @@
+{
+  "name": "Physical Target Accomplishment Tracker",
+  "description": "A secure, auditable web application for Partido State University’s Institutional Planning and Development Office (IPDO) to manage college accomplishments against physical targets.",
+  "requestFramePermissions": []
+}
